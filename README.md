@@ -1,6 +1,6 @@
 # k-frontend-worker
 
-K1346 · 后台工作线程 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1346 · 后台工作线程 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 Web Worker 消息信箱投递器，校验工作线程存活态、消息载荷大小上限与队列水位，终止后拒绝投递。
 
@@ -11,7 +11,7 @@ Web Worker 消息信箱投递器，校验工作线程存活态、消息载荷大
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import frontend_worker;`：
 
 ```sh
-k add kense-labs/k-frontend-worker --version "^0.1.0"
+k add kense-labs/k-frontend-worker --version "^0.1.1"
 k lock
 k audit
 ```
