@@ -1,0 +1,8 @@
+{
+  "scope": "Web Worker 消息信箱投递器，校验工作线程存活态、消息载荷大小上限与队列水位，终止后拒绝投递。",
+  "domain": "线程存活态、队列长度与载荷字节数共 48 组后台消息投递验证。",
+  "mutant": [
+    "    if w.queued >= w.max_queue {",
+    "    if w.queued >= w.max_queue + 10 {"
+  ]
+}
