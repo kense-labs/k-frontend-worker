@@ -1,7 +1,7 @@
 namespace frontend_worker;
 
 import std;
-import .internal.core;
+import .internal.frontend_worker_core;
 
 struct WorkerPort {
     terminated: bool = false,
@@ -29,7 +29,7 @@ fn post_message(w: WorkerPort&, payload_bytes: i64) -> PostResult {
     if w.terminated {
         return PostResult { ok: false, rc: 1, queued: w.queued, .. };
     }
-    if !core::valid_payload(payload_bytes) {
+    if !frontend_worker_core::valid_payload(payload_bytes) {
         return PostResult { ok: false, rc: 2, queued: w.queued, .. };
     }
     if w.queued >= w.max_queue {
