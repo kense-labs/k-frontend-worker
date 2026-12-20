@@ -1,6 +1,6 @@
 package {
     name = "frontend_worker"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1346 K 后台工作线程 (用户界面 / 浏览器应用)"
