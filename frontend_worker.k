@@ -17,7 +17,7 @@ struct PostResult {
     queued:  i64  = 0,
 }
 
-fn worker_diagnostic(rc: i64) -> const u8[:] {
+inline fn worker_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "worker_terminated"; }
     if rc == 2 { return "invalid_message_payload"; }
@@ -25,7 +25,7 @@ fn worker_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn post_message(w: WorkerPort&, payload_bytes: i64) -> PostResult {
+inline fn post_message(w: WorkerPort&, payload_bytes: i64) -> PostResult {
     if w.terminated {
         return PostResult { ok: false, rc: 1, queued: w.queued, .. };
     }
